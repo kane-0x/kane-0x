@@ -2,7 +2,7 @@
   <img src="https://github.com/user-attachments/assets/6d57647b-f728-4c70-bfb9-3b4d269becf6" width="100%" />
 </p>
 
-<h2 align="center">my current obsession ^</h2>
+<h2 align="center">my current obsession</h2>
 
 
 
